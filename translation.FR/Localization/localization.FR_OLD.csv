@@ -1,4 +1,4 @@
-Id;Text;01.10.31934
+Id;Text;01.11.32090
 Empty;
 #Barricade.NameId;Barricade
 #tinkered.Tooltip.Name.Loca;Tinkered
@@ -10535,7 +10535,7 @@ SmallRangeTeleport.Tooltip.Name.Loca;Smoke Bomb
 #BloodMeadSkill.Tooltip.Name.Loca;Drink Blood Mead
 #Summon Primordial.Tooltip.Description.Loca;Corrupt a [unexplored]Primordial Hex[/] and summon the <nobr>[mUnit] [unit]Primordial Titan[/].</nobr>
 #Mindcontrol Any.Tooltip.Description.Loca;Take control of a target unit that is not immune to mind control.
-ItemDefinitionTooltip.ItemDefinitionTooltip.ProvidesBattleSkillLoca;Provides [skill]{what}[/] skill in battle.
+ItemDefinitionTooltip.ItemDefinitionTooltip.ProvidesBattleSkillLoca;Consume to use [skill]{what}[/] skill in battle.
 #Neutral Orcs.DisplayName;Orcs
 MainCampaign.CampaignDisplayName;Path of the Circle
 #Silver Drift Hollow City Trap 1.bb180516-b708-4225-a4e8-4429badd6ec1;A giant crystal has been brought into the city square. Even from afar you can see that something is encased in it. A dwarf!\n\n"Why is no one helping him? Glamrig!"\n\nYou see a dwarf in a leather smithy’s apron approach the crystal with a large pick-axe. His eyes are red and swollen from crying. He swings hard, but his axe barely leaves a mark.
@@ -10978,8 +10978,8 @@ Misty Coast Cracks in the Foundation.175f0559-6f35-40fa-a9c0-cbeaab82a6d8;They s
 #Misty Coast Cracks in the Foundation.a6c965ac-0f45-43c3-a801-bde6a1a62556;"No! No," Toraq insists. "Fighting each other in... these times of calamatous omens... I wish that we could all stand together. I wish for us all to be united. If they do not see it so, so be it but that does not mean we must destroy each other when we already face another war!\n\nThat is what I wish for them to understand," he tells you. "Just because we do not agree on the way forward, does not mean we must fight. There is room enough for all here."
 Misty Coast Cracks in the Foundation.a256910f-c246-47af-97fb-f60fa88ae7f2;So what would you have me do?
 #Misty Coast Cracks in the Foundation.bbd2405b-2ffc-4eaf-9736-3e24d7b31e74;"And they can have it!" Toraq insists. "We have never once told them they must come here or help us build this place, we have told them they are welcome. There is room enough for all here! That is my message to them, that is what I want them to understand.\n\nThis attack came without warning, without any reason! I do not want to fight them!"
-#Misty Coast Cracks in the Foundation.e8a564a4-4ab3-4568-a4fa-65ba0c003253;Toraq brushes his hands clean again and thinks for a moment before saying: "This is my problem to fix, mage. I know this. To do that, I must know what has changed, for I think something has.\n\nBut if I ask questions now, they will be suspicious. I ask you to find out what has changed - why they attacked us - and I will do the rest."
-#Misty Coast Cracks in the Foundation.7767097b-a035-4e57-9d67-34f01810a746;"Maybe." Toraq shrugs. "Of course you must do nothing either. I cannot and will not force you. But, if it helps, know that I ask you because you have built trust with us now, mage. It will not be lost simply because you did not help us once."
+#Misty Coast Cracks in the Foundation.e8a564a4-4ab3-4568-a4fa-65ba0c003253;Toraq brushes the dirt off his hands and thinks for a moment before saying: "This is my problem to fix, mage. I know this. To do that, I must know what has changed, for I think something has.\n\nBut if I ask questions now, they will be suspicious. I ask you to find out what has changed - why they attacked us - and I will do the rest."
+#Misty Coast Cracks in the Foundation.7767097b-a035-4e57-9d67-34f01810a746;"Maybe." Toraq shrugs. "Of course you must no do anything. I cannot and will not force you. But, if it helps, know that I ask you because you have built trust with us now, mage. It will not be lost simply because you did not help us once."
 #Misty Coast Cracks in the Foundation.6f85a747-f96b-47db-b81c-93d3733e8e9a;This seems beyond my purview.
 #Misty Coast Cracks in the Foundation.4bd555cd-8132-4de6-a803-9f7f1f5c8823;Hmm. Very well. I will see what I can do.
 #Misty Coast Cracks in the Foundation.5760828d-640e-4f9f-a27f-7d3cd1ea867f;I will make no promises.
@@ -12767,8 +12767,8 @@ Uram Gor City Introduction.21acb821-7a54-4417-84b8-9de868f8370d; Interesting.
 #Regan Gor Demons 2.724b2470-7029-4ace-ba67-7aa6e0bcc626;Stay hidden!
 #Regan Gor Demons 2.ebe503d1-465c-46b2-a96b-ba5414692f3b;Your troops move carefully towards the noise, evading lava puddles and lose gravel where they can.\n\nNonetheless, a troll spots you and calls out in fear: “Help! Kill them!”\n\nThe demons retort in a throaty language you don’t understand. Then, one of them turns towards you and grins.\n\n“Forget those weaklings. Help us and gain our support!”
 #Regan Gor Demons 2.58110dfc-e3db-40d8-8257-35122364a16c;I will not risk my soldiers!
-#Regan Gor Demons 2.c621ce77-4b46-4dd8-9f62-973c93bdffbe;The trolls collapse where they stand, slowly caring for their wounds.\n\nWhen one of them finally finds his words, he says: “You have done us a great favor. There is no way to repay this debt than to serve you now. Will you accept?”
-#Regan Gor Demons 2.98a17c46-51b1-43e5-874d-197fb7560272;Of course! I would be glad to have you.
+Regan Gor Demons 2.c621ce77-4b46-4dd8-9f62-973c93bdffbe;The trolls collapse where they stand, slowly caring for their wounds.\n\nWhen one of them finally finds his words, he says: “You have done us a great favor. There is no way to repay this debt than to serve you now. Will you accept?”
+Regan Gor Demons 2.98a17c46-51b1-43e5-874d-197fb7560272;Of course! I would be glad to have you.
 #Regan Gor Demons 2.45bb6023-ca6d-4e6d-a354-1534ee6231d4;“You fought well for a measly mortal,” one of the demons calls out. “Let’s see what you are truly capable of!”\n\nWithout further warning, the demons take up fighting stances again, this time turning on you.
 #Regan Gor Demons 2.48496f2a-3d0e-4b40-abf7-462d439570cc;They betrayed us! Run!
 #Regan Gor Demons 2.c51c8b33-c75a-4b77-92b4-6df0a9f8e871;The demons celebrate their victory with harrowing screams.\n\nAs if from nowhere, a horned beast joins them and addresses them in the common speech: “The general calls! We are needed elsewhere. Follow! Regan Gor will soon be ours!”\n\nThe others follow suit without question, vanishing behind a ledge.
@@ -12778,7 +12778,7 @@ Uram Gor City Introduction.21acb821-7a54-4417-84b8-9de868f8370d; Interesting.
 Regan Gor Demons 2.7b9ea9a9-7e3f-4cf1-9fd6-323d2d2f8a49;Fight at the trolls' side!
 Regan Gor Demons 2.b9c0cf00-4ab9-4358-8146-b9a0d85282ff;Fight at the demons' side!
 #Regan Gor Demons 2.74557700-1439-4ffd-b612-9e2e3abe66fa;Those vile creatures.
-#Regan Gor Demons 2.8737c911-13c7-45e9-811c-2aba0661a0ce;As if I would let you live.
+Regan Gor Demons 2.8737c911-13c7-45e9-811c-2aba0661a0ce;As if I would let you live.
 #Regan Gor Demons 2.a087f545-ea5b-4e72-9715-dafdd467d7bb;Your general?
 #Regan Gor Demons 2.514f6507-81ba-4bd6-8b35-489eea34e97b;The large creature gives an almost comical shrug.\n\n“Don’t worry about them. Judging by your skills, they will mean nothing to you. Besides – they still reside in our realm, managing the prince’s army.”
 #Regan Gor Demons 2.10bf1332-581a-49d6-915c-de2361c521c4;There is a prince as well?
@@ -14703,9 +14703,9 @@ FactionModifierTooltip.GrantsUnitModifierWithoutTag;All units except [unittag]{t
 PlayerData.Loca.ConstellationInfluenceLoca;{Value:+-c} from constellations
 Crystal T1.DisplayName;Uncut Jewel
 Crystal T3.DisplayName;Flawless Jewel
-Crystal T2.DisplayName;Jewel
+Crystal T2.DisplayName;Cut Jewel
 AstroT1Slot.SlotLocaIfEmpty;Uncut Jewel Slot
-AstroT2Slot.SlotLocaIfEmpty;Jewel Slot
+AstroT2Slot.SlotLocaIfEmpty;Cut Jewel Slot
 AstroT3Slot.SlotLocaIfEmpty;Flawless Jewel Slot
 AstroAnySlot.SlotLocaIfEmpty;Any Jewel Slot
 CrystalTab.Tooltip;Jewels
@@ -14778,7 +14778,7 @@ AlchemyProductionEntryTooltip.MultipleAmountHeaderText;{amount}x [item]{what}[/]
 DLC_Teaser_DLC3.Astromancy;New Mage-Archetype:\n<color=#FFEFDC>Astromancer</color>
 DLC_Teaser_DLC3.DarkEvles;Darkness returns with the\n<color=#FFEFDC>Dark Elves</color>
 DLC_Teaser_DLC3.Scenarios;Ruin is brought by\n<color=#FFEFDC>Zahaar the Snake</color>
-UnitUpgradeChoiceTooltip.UpgradeBlocked;[malus]This unit cannot be upgraded here![/]
+UnitUpgradeChoiceTooltip.UpgradeBlocked;[malus]Units cannot be upgraded while in the battle screen![/]
 BuildNextFreeRoom.Localization;Build in next free room
 StackUnitSkillSourceSelection.Title;Select Source
 Constellations.OtherSocketable.TabName;Other Fusable
@@ -14792,7 +14792,11 @@ LocationModifiersTooltip.LocationModifiersTooltip.InfluenceIncomeMultiplier;{Inf
 LocationModifiersTooltip.LocationModifiersTooltip.DisableMiningTicks;The location does no longer [bonus]deplete[/].
 Balloon.DisplayName;Balloon
 #End_GAME_COMBAT.c1b2e4cc-0443-43d1-8181-031efdc7cd0c;A vicious hiss announces Zahaar’s presence, his voice dripping with vitriol.\n\n"You have thwarted my  plans long enough. You will rue standing in my way, mage!" the dark elf says, staring at you with unflinching malice. "You will suffer for this as I end you ever so slowly, to afford you ample time to repent your foolishness."
-Id;Text;01.10.31934
+AstrologyConstellationSelectionScreen.Title;Choose a constellation
+HeroPage.NewAbility.Title;New Ability
+QuestCompleted.Title;Quest Completed
+Package.com.ownedbygravity.sf.free2.DisplayName;Hero: Goberalt
+Id;Text;01.11.32090
 FreeMode Campaign.CampaignName;Origins
 FreeMode Campaign.CampaignDescription;With your tower established and the basics mastered, delve deeper into the mysteries of the Allfire. Expand your domain, gather knowledge and grow stronger.\n\nWill you find friends in the ranks of the Circle? Or just enemies?
 CampaignSelection.FreeMode.Loca;Straight Into Action: Start with everything unlocked and the world at your fingertips.
@@ -15084,7 +15088,121 @@ Invader_Wyvern.NameId;Ashfang
 #Invader Start.db04d4b6-ac06-4729-ad68-468e41a3049b;Now is the time to seize that power for myself!
 Invader_Yarbag.NameId;Yarbag Ironstorm
 Invader Ashfang Promotion.Tooltip.Name.Loca;Tamed
-Id;Text;01.10.31934
+Id;Text;01.11.32090
+Hero_Goblin_02.NameId;Goberalt of Smellia
+Give MonsterHunt.Tooltip.Name.Loca;Monster Hunter
+MonsterHunt Skill.Tooltip.Name.Loca;Track Monster
+#MonsterHunt Skill.Tooltip.Description.Loca;Inspect your surroundings to find tracks of the closest [malus]blighted Monster[/]. If there is none, this instead gives you the [tutorial]distance[/] to the nearest monster's location.
+#MonsterDen.Name;Monster's Den
+Hero_Goberalt_Research.DisplayName;Grimoire Page: Goberalt
+Goberalt Tracking 1.8bee7f8a-1680-49c7-a32f-66f9c52a05c8;The monster moves on and, vexed by the inconvenience, the goblin kicks at a stone and growls.\n"Zarach's ass! Have to track it again." 
+#Goberalt Tracking 1.90aed0ac-3a45-4aff-a6bb-c520b0d51539;Following the winding trail of dirt piles and holes, Goberalt guides you to a burrow - the large hole smells of earth and decay.\n\nTriumphantly holding up the enchanted amulet he turns towards you. \n"Hunt is over - time to slay."
+#Goberalt Tracking 0.f7a1caf8-dcac-4569-badb-f9af1c24c9fd;When Goberalt finally finds a fresh track that makes the amulet glow faintly, he rejoices with a monotone 'Hrmpf'.\nHe kneels next to it and his fingers slide over the claw marks as he leads you toward a deep burrow.\n\n"This one likes to dig."
+#Goberalt Tracking 2.f7a1caf8-dcac-4569-badb-f9af1c24c9fd;Again, Goberalt points out fresh tracks - large chunks of broken, soft eggshells clutter the ground.\n\n"Not your average giant eggs. Crystal residue all over them. Must be the shards' magic. Lots in the trees and bushes all around."
+#Goberalt Tracking 4.f7a1caf8-dcac-4569-badb-f9af1c24c9fd;Once more, Goberalt followed the soft glow of the amulet to fresh tracks. This time, however, the trail was difficult to spot for the untrained eye.\n\n"Almost missed it." His finger points high into the trees.\n"Barreled through there like dwarven mortar. We're hunting a flyer. Lost the trail, but we're close. I feel it in my bones."
+#Goberalt Village.ebdf97cf-4357-42ba-96a2-a2af7a9f9808;Seemingly satisfied with your reply, the stout goblin waltzes back to Bait, still celebrated by his clan as 'greatest hunter of all time'.\n\nAn idea comes - this piece might be enough to weave a tracking spell based on the law of similarity. But first, it must be studied. Perhaps your master’s book holds more answers to what this truly is.
+#Goberalt Outro.49583e02-21be-49fe-85c4-cfc029249f1f;Explaining the further existence of bits and pieces of the Fallen's Blood and the danger of it's corrupting influence, you send the goblin to find and collect them all.\n\n"We make a good team. I'll carry on killing monsters in the ruins of this world for you until some monster kills me."\nUnder his breath, he mutter, "But I'll stay close and keep an eye on you. Just in case."
+Goberalt Quest;Smellia under Siege
+#Goberalt Hiring.3ba57d86-1a7b-4bc2-b14a-db39135470a7;Dismounting with a growl, he strides toward you in what you assume should be a threatening manner.\n\n“One chance, mage. Come and kill the beast - or I will hold you responsible.”
+#Goberalt Hiring.7f881021-c23e-48b0-a057-6eb2cce08c69;A persistent rain has fallen for hours. The soft, lulling patter on the windows is suddenly shattered by a croaking, cocky voice.\n\n“Let me through! I am Goberalt of Smellia, and I’ll speak with that warlock whenever I damn well please!”
+#Goberalt Hiring.0bd5d425-94f5-42a6-b4ba-a02a55c7e89f;What's the meaning of this?
+#Goberalt Hiring.4fbb8f01-55f9-4a3d-ba79-6422fa3d47f1;A goblin, with rare salt-and-pepper hair, astride a drenched and morose pony trots into your halls, soaked to the bone and scowling. His finger jabs toward you.\n\n“You! Admit your evil deeds, warlock!”
+#Goberalt Hiring.7d733640-b0a7-451d-b5b5-7adcbf2c485d;Excuse me?
+#Goberalt Hiring.ea4631e1-5da1-4af8-9f17-72ab9eb89f0a;Explain yourself or eat a fireball, Goblin.
+#Goberalt Hiring.74b849f3-21e8-4be1-81e4-9bf2689f0e8a;Glowering, the goblin huffs. “A troll's tearing through my village - eating livestock and goblins. Glowing with magic. Too strong for even our full clan to slay. You’re the only mage nearby. Must’ve been you!”\n\nHe snorts. “Is killing small folk just sport to you?”
+#Goberalt Hiring.c7de3d35-065b-4a92-9d06-0371d55f7b14;I did no such thing!
+#Goberalt Hiring.54a84ff8-f988-4c3f-a60a-2525ce26d7f4;Why do you say it's magical?
+#Goberalt Hiring.8becd8d5-88df-4682-ad82-69ec92bebf88;Fine. I'll help you slay this creature if you join me.
+Goberalt Hiring.18b40a4a-1096-4ce8-be73-5b1656b07d54;One more step and you'll be dead. Leave. Now.
+#Goberalt Hiring.ec2b8186-7c72-4647-8d7d-d12ea9cc92e2;He eyes you, confused. At first, he shakes his head - then slowly nods. Something in your voice must have convinced him.\n\n“Alright. Bait will show you the way to Smellia. You help end this evil. I owe you one.”\n\nBait - the pony - snorts derisively at that.
+#Goberalt Hiring.9fdd7883-a759-4838-93c8-10f89dd536ef;You have yourself a deal.
+#Goberalt Hiring.fc373426-18ab-495c-9f0d-6e949b4d6d30;Glaring daggers at you, he growls. “It is a mistake not fearing me. I’ll be back. And my wrath will be thousandfold.”\n\nWith that, Goberalt stomps off, dragging his wet pony behind him by the reins.
+#Goberalt Village.223e653b-c4c5-428e-95aa-e036c774158f;The goblins must have dug the trap as a last resort - snaring the beast but lacking the means to kill it.\nGoberalt shoots you a furious glower.\n\n“Thing ate most of the clan's supplies and some warriors. Now show me what you got!”
+#Goberalt Village.bc081ff8-b85a-4e39-93bb-bdb995a62540;Arriving in the ramshackle village, you’re greeted by the stench of rotten meat and unwashed goblin. Just on the outskirts, you spot a towering figure, half-stuck in a deep pit - the troll! \nEven from a distance, it’s clear Goberalt wasn’t lying: the creature pulses with magic. \nAnd are those... crystal growths on it's shoulder?\n\n\n
+#Goberalt Village.e1eff265-e79b-4411-aeef-6b03a6f2845a;That troll does look odd.
+#Goberalt Village.71aeae68-0830-40e7-a37d-cd0f4368857c;Exasperated by your recent retreat, Goberalt raises an angry eyebrow. “You run? Not ready to do your part?”
+#Goberalt Village.78d5c6bb-049d-472e-a657-647db1b0780a;The troll falls swiftly under your practiced command, and a roar erupts behind you from a multitude of goblin throats.\n“Goberalt! Goberalt! Goberalt!”\n\nIt seems the goblins are celebrating their kin as the heroic slayer of the troll. You can’t help but raise an eyebrow at that.
+#Goberalt Village.239833e6-7bd9-49d4-96ce-8237128ae6cf;Time to have a look at that troll.
+#Goberalt Village.749e817d-5818-45f3-b03c-625ee1867dc0;While the goblins are pelting waste at the hulking corpse, you examine the strange growth on the troll. It all seems to have grown out of a single point near his right shoulder blade. Carefully, you strip away the flesh and reveal a large shard lodged deep inside. The moment you remove it, the growths turns porous and crumbles to dust, leaving you with just the oily glittering green shard.
+#Goberalt Village.14c36e1a-1b8c-4cfa-95a6-efdcbd3d6f36;Sounds good to me. Let's go.
+#Goberalt Research.d10a0d73-48a1-4790-810b-6c90561a314a;Weaving your own magic, you bind the essence into an amulet that glows when near its other parts. This should be enough to track down the rest.\n\nJust as you finish, Goberalt enters your room.\n"Scouted around village. Too many tracks."\nYou explain the amulet's use to him, and Goberalt nods once and grunts. \nIt seems that's all the confirmation you'll get. 
+Goberalt Research.45da0b1d-5e17-49f3-bf11-b8c5a6144828;Ah, if only I were an Astromancer...
+#Goberalt Village.a128d7bb-6fe3-4cc9-9f7c-aba65e1ca7cc;“Warlock?” Goberalt’s throaty voice cuts in. He eyes you, having clearly watched you study the shard.\n\n“Looks like a splinter from a bigger stone. Whatever the cause, this corruption needs to be cleansed and I'm the goblin for the job. You want more of those shards, I want more of those monsters dead. You may join me on my hunt.”\n\nThe success has clearly gone to his head.
+#Goberalt Research.92314c1a-dab5-42b2-9e91-14fc7f8f5597;These rare and powerful crystals are said to have appeared after the fight of the guardians. Zarach and Nor were not defeated, but wounded and banished. Those wounds seeped magic, soaking comets and stars around them - only for some of them to find their way down to Fiara. But it is a rare occurance.
+Goberalt Research.38d73f47-24a3-4e41-a472-735c0cf05eeb;Securing the remaining shards should become my top priority.
+#Goberalt Research.6274ab21-ecdb-4d1a-bc08-0fb5ea7f1e89;At first, your master’s book reveals nothing about the shard. But as you delve deeper, you find legends of falling stars, said to be the crystallized blood drops of the renegade guardians themselves! \n\nThe more you study the legends, the clearer it becomes: this must be the Fallen's Blood.
+#Goberalt Research.022c6ac6-7349-4adf-9252-a0bebf43a7ee;I remember reading about those crystals somewhere.
+Goberalt Research.b2c8a90d-018d-4c96-84b1-44398d9c97ab;But how did it change the troll?
+#Goberalt Research.c70b9d27-3967-4422-923a-b06fc0ac86a4;I'll trust you to find the rest.
+#Goberalt Tracking 0.2a37d93c-8b43-4e92-9c0b-27e226415f46;Like a badger or rabbit?
+#Goberalt Tracking 0.37cc4467-7505-4101-a494-c050e5f08abf;He snorts. "Bloody big badger that." \nHis head tilts  as he inspects the large hole before you.\n\n"Went through the ground like a dwarf through a case of Finon Beer. Tunnels and holes all around here. Makes no sense - like it's gone crazy."
+#Goberalt Tracking 0.e2e80bba-8da3-4feb-bbf0-3466b8c36028;So we continue carefully.
+#Goberalt Tracking Repeatable.1ed94edc-8824-472f-b8aa-ce667ded8497;People have heard tales of Goberalt's exploits sung by many a bard. They’ll surely toss a coin to their hunter or show appreciation in some other way, if Goberalt continues to vanquish the nearby monsters blighted by slivers of the Fallen's Blood.\n\n"Shall we continue the hunt?" Eager, he fiddles with the necklace, softly glowing through his fingers.
+#Goberalt Tracking Repeatable.8232305f-e852-4f21-b93c-fded59542a2f;Let's see what we're dealing with.
+#Goberalt Tracking 2.2a37d93c-8b43-4e92-9c0b-27e226415f46;What else could it be, I wonder?
+#Goberalt Tracking 4.2a37d93c-8b43-4e92-9c0b-27e226415f46;Let's find it quick.
+#Goberalt Tracking 3.d2038f13-9666-4945-8463-540665be3d72;Goberalt has led you to a stretch of land where the ground is covered with long strands of thick silk. The individual strands are forming an intricate net, spanning over boulders, trees and structures.\n\n"Center of the web, no doubt. The amulet glows like mad."\n
+#Goberalt Tracking 5.6c04a6cf-a8f2-4155-93cc-8e0a4f130741;The enchanted amulet begins to pulse with a blue glow, signaling the monster's approach. Instinctively, Goberalt snaps his head up, scanning the sky. Suddenly, you both hear a deafening screech.\n\n"Incoming!"
+#Goberalt Tracking 3.f646ae6c-cb8a-49a5-a111-4b7e1b558119;This doesn't bode well...
+HeroPage_Goberalt.BaseDescription;A goblin, all grim and grit, has joined my ranks. He raved about a magical troll. I’m intrigued. Could it be the work of another mage, seeking entry to the Circle? I should keep an eye out for the competition.
+GoberaltPage.Assemble.Button;Assemble Crystal
+GoberaltPage.Track.Desc;Keep tracking Monsters to collect shards.
+GoberaltPage.FinishQuest;Finish the adventure <b>Smellia under Siege</b> to continue.
+#CampaignFeature_Hero_Goblin_02.Description;Meet the renowned monster hunter and mercenary of few words, Goberalt of Smellia. \n\nWhen strange magic threatens to wipe out his clan, he sets out to hunt down whoever - or whatever - is responsible.
+#Goberalt Pony.Tooltip.Name.Loca;Bait, the Pony
+#Goberalt Hiring.936165fe-cf01-4842-8c9a-8d1b04d69d9c;Could it be... Mugwa cultist trolls?
+GoberaltPage.Shard01;Turns out the goblin wasn’t lying - there really was a magical troll. But the magic came from a strange shard lodged in the creature’s flesh. I’ve never seen anything like it. I need to study it further.
+Hero_Goberalt_Research.Milestones.Array.data[1].Goals.Array.data[0].FluffTitle;Examine the strange shard
+GoberaltPage.Tracking.Desc;This shard appears to be part of a fallen star or some other unearthly object. From it's shape I deduct the original stone broke into four parts. I’ll have Goberalt track down the rest and claim the shards for myself. The power it exudes is far too great to let anyone else have it.
+GoberaltPage.Shard02;Another piece of the Fallen's Blood. The more I collect, the more clearly I can feel the magic coursing through it. If this is a natural occurrence, it is the rarest I can imagine. Perhaps it really is touched by the divine.
+Crystal Infection.Tooltip.Name.Loca;Crystal Blight
+Goberalt Village.efd71740-4788-4ada-a6f3-2ad7e5a93ea2;Goberalt will want to witness this. 
+Goberalt Village.fbaf9ac2-3f12-48ef-9c42-4d5b9ef181ba;I should return with him.
+#Goberalt Outro.78b9d335-6a3f-4fa5-b998-551514dd9b5b;Good luck for the hunt.
+#Goberalt Outro.8dc66e0c-7550-4769-81d4-b2f01c340b20;As you finally fit the pieces together, the magic oozing from the stone suddenly surges, its power multiplying in an instant. The stone mends as if it had never been broken. \n\nA wave of ecstatic energy rushes through you as you sense the divine power imbued in it. A shame Fallen's Blood are so rare. Who knows if another stone will fall within the next thousand years?\n\nLegend has attributed its appearance to the guardians. If that’s holds true, you may have just interrupted someone’s attempt at creating new life. A follower of Zarach, or perhaps his brother Nor?
+#Goberalt Outro.45d5f685-f1ea-4f62-89b9-daf6a5e6633f;Great power is within my grasp.
+#OnDeathCrystal.Tooltip.Description.Loca;When this unit dies a [unit][mUnit] Humming Crystal[/] grows from its corpse.
+OnDeathCrystal.Tooltip.Name.Loca;Crystallize on Death
+#TeleportWithCrystal.Tooltip.Description.Loca;Burrow to target hex within {range}, leaving a [unit][mUnit] {SpawnedObjectAtOriginalPosition.NameId}[/] behind, and produce a [skill]Shockwave[/] at target location.
+#TeleportWithCrystal.Tooltip.Name.Loca;Seismic Ambush
+#SummonCrystalsInLineSkill.Tooltip.Description.Loca;Deal {damage} damage or otherwise summon a [unit][mUnit] {SpawnedObject.NameId}[/] on each position in a line [aoe]{rangeValue} <nobr>[aoe][iaoeline:c][/]</nobr> Tiles[/] in front of the user.
+#SummonCrystalsInLineSkill.Tooltip.Name.Loca;Crystaline Surge
+Crystal Aura.Tooltip.Name.Loca;Crystalline Ward
+#Item_Astrology_Goberalt.Tooltip.Name.Loca;The Fallen's Blood
+#Goberalt_Trophy_01.Tooltip.Name.Loca;Molebeast Thropy
+#Goberalt_Trophy_02.Tooltip.Name.Loca;Broodmother Trophy
+#Goberalt_Trophy_03.Tooltip.Name.Loca;Griffon Trophy
+CrystalGrowth.NameId;Humming Crystal
+#Crystal Infection.Tooltip.Description.Loca;The crystal has full reign over this unit's mind, preventing all forms of mind control.
+#Crystal_Molebeast.NameId;Blighted Molebeast
+#Crystal_Troll.NameId;Blighted Troll
+#Crystal_Spider.NameId;Blighted Brood
+#Crystal_SpiderQueen.NameId;Blighted Broodmother
+#Crystal_Griffon.NameId;Blighted Griffon
+MonsterHunt KotH.OnTurnCountReached.Effects.Array.data[0].NoMoreTreasureHuntLocationsMessage;No monster tracks can be detected.
+#Goberalt_Fight_Molebeast.06ff2253-d956-4f70-b02d-70adeaa42b1f;A giant molebeast, its hulking body studded with jagged crystal growths, lets out a thunderous roar. Goberalt wipes a mess of spit and half-chewed meat from his cheek.\n\n“Your first and last mistake, beast.” he growls.
+#Goberalt_Fight_Molebeast.01afa2ea-f53b-4ed1-bc1d-6b08837648a3;Seemingly with ease, the goblin zips around the creature like a green flash - cutting away at the large monstrosity until it is defeated.\n\nWhile you free the shard from it's current home of flesh and sinew, he saws off the large head.
+#Goberalt_Fight_Molebeast.d266fd94-6742-4d5e-bf91-5f6b5a71e853;Goberalt, what in the Allfather's name are you doing?
+#Goberalt_Fight_Molebeast.3ab38b42-7cfd-43e2-a0ea-2008822891b6;He shrugs. "What? Makes a good trophy." Continuing his gruesome work, he adds, "Helps me learn. Helps me remember. You study books, I study monsters."\n\nKnotting the blood drenched massive head to the protesting Bait's saddle, he looks proudly at his work.
+#Goberalt_Fight_Molebeast.8b9eb406-9f6f-4cea-9514-12ca2b623900;You're disgusting. Onto the next.
+#Goberalt_Fight_Molebeast.9b672a95-ca9b-427f-8410-7d9e9a8db7e0;Makes sense. Onwards, the next shard awaits.
+Goberalt_Fight_Molebeast.ca112dbe-7287-41d3-813d-7fff1fb39f37;Goberalt's Hunt
+#Goberalt_Fight_Spider.ab50e8ca-dd20-4275-8635-f354863775f2;Finally, you see it - a large spider, surrounded by it's younglings, with crystals encasing their bodies. The magically enhanced creatures scuttle ahead, unstoppable and deadly.\n\n"I will add your head to my collection," Goberalt growls, baring his sharp teeth.
+#Goberalt_Fight_Spider.deff5cbd-be91-484c-beea-097482407382;Just as he promised, Goberalt severs the beast's head immediately after killing it. He tosses the shard your way, almost dismissively. He got what he wanted, after all. \nYou watch, as the growths on the spider's body slowly disintegrate into dust.\n\nThe energy pulsing from the precious stone makes your hand tingle. One more piece, and it’ll be complete.
+#Goberalt_Fight_Griffon.ac4fe3a3-8784-46a0-929e-20ea75ed30b3;Heavy wings flap above as a massive griffon, with glowing crystals bulging from its body, descends on you like an eagle upon a rabbit.
+#Goberalt_Fight_Griffon.4ad771a3-75a5-45dc-aaf5-66462cbbc6be;Pummeled and lifeless, the griffon’s head soon adorns another leather strap hanging from Bait’s saddle. Satisfied with his work, Goberalt nods to you.\n\n“Good hunting.” He presses the shard into your hand as the crystal growths on the beast shatter and are blown away by the wind.\n\nAt last, the final piece is in your posession.
+#Goberalt_Fight_Griffon.d266fd94-6742-4d5e-bf91-5f6b5a71e853;Now I can assemble the Fallen's Blood.
+#Goberalt Hiring.3b24ea0c-d266-439b-b22e-b3440d1f9f11;Obviously losing his patience, the goblin huffs. "Glowing crystals over its body? Unnatural strength? Black shadow over it's eyes? Obviously not natural!"\n\nYou begin to mentally flip through every bestiary you own - none holds a description that would fit such a creature. Seeing such a thing would surely prove interesting.
+#Goberalt Hiring.8ba1acd4-5f6a-4e32-97a1-099b1385e7c0;Intriguing. Join my ranks - we'll help each other out.
+CrystalRainBE.Tooltip.Name.Loca;Crystal Rain
+#CrystalRain_BattleEnchantment.Id.Description.Loca;Each turn [bonus]marks[/] will appear on {NumberOfTargets} random positions on the battlefield.  Next turn a [unit][mUnit] {Unit.NameId}[/] will spawn on each free marked position.
+#Goberalt Research.8c1c8638-df58-46fe-b4a3-949f610c4388;How do I find the rest?
+#Goberalt Research.bf831a4e-0a9a-4063-adfb-df05a2bac970;When the crystal shattered on the ground, bits and pieces must have burrowed into creatures all around the impact site. If this stone is truly a drop of blood from the renegades, then their twisted power is what must have corrupted their minds and bodies. \n\nEven now, that you're studying this piece before you, you can feel the dark magic pulsing from it.
+#Goberalt Village.ec76c4be-0835-4716-be4e-a5eec104df91;Of course, oh great hunter. Thank you.
+Item_Shard_Goberalt.Tooltip.Name.Loca;Fallen Shard
+#Goberalt Outro.12448f1e-6a50-4548-87cf-2b1a6ecda848;Your musing are interrupted by Goberalts entry. \n"What'll you make with it? Ah, don't care. What do we hunt next?"\n\nHis words make you think. Since the crystal did not shatter clean into four pieces, there ought to be more beasts corrupted by the dark magic within it. Despite having collected a full drop of the Fallen's Blood, acquiring those could prove profitable. 
+#Goberalt Outro.0520ae0f-5c45-484f-b7dc-b29d8f378b99;We continue our work.
+Id;Text;01.11.32090
 CRAFTING DEMONOLOGY.DisplayName;Demonology Spellpage
 SCHOOL OCCULTISM.DisplayName;Occultism Spellpage
 Summon Minion Demon.Tooltip.Name.Loca;Cultist Training
@@ -16350,7 +16468,6 @@ FirstTimeScreen_Crafting_Reaffiliation.FirstTimeScreen_Crafting_Reaffiliation.Tu
 FirstTimeScreen_Crafting_Amalgamation.FirstTimeScreen_Crafting_Amalgamation.TutorialName;Crafting (Amalgamation)
 Demonology Room Good.Milestones.Array.data[1].Goals.Array.data[0].FluffText;Now that I have a steady supply of cultists, I should increase my influence in the cities and gather new followers.
 Demonology Room Good.Milestones.Array.data[2].Goals.Array.data[0].FluffTitle;Amalgamation
-#Demonlord_City_HQ.9f24e5f6-f8a5-41c8-b988-368ecf800395;"You have returned. Did you think about my offer?" The demonlord regards you curiously.
 Demonology_Fusion_A.Tooltip.Name.Loca;The Seer
 Demonology_Fusion_AD.Tooltip.Name.Loca;The Wraith Lord
 Demonology_Fusion_AL.Tooltip.Name.Loca;The Archon
@@ -16420,7 +16537,7 @@ Troll_Barracks.Name;Troll Hovel
 #Cult_DarkElf.Tooltip.Fluff.Loca;Your cold light is a welcome sign for the creatures of the night.
 #Cult_DarkElf.Demonology.Suffix;[cult]of the Silver Sickle[/]
 #Demonology_Fusion_Special_07.Tooltip.Name.Loca;<i>[point_death]The Drowned King[/]</i>
-Id;Text;01.10.31934
+Id;Text;01.11.32090
 School_Dreamweaving.DisplayName;Dreamweaving
 Ice Weapons.Tooltip.Name.Loca;Ice Weapons
 Ice Weapons.Tooltip.Description.Loca;Enchanted units melee and ranged attacks deal [mElemental] damage and can cause [statuseffect]frostbite[/].
@@ -16775,7 +16892,7 @@ Scenario02 FactionPromotion HiringCost.Id.Description.Loca;[malus]Hiring units f
 CampaignSelection.RiftWeeks.Loca;Rift Activity: Chaotic weekly effects happen every other week.
 WSE_Sleepwalk_01_Promotion.Tooltip.Description.Loca;This unit recently sleepwalked and cannot do again for a while.
 Scenario02 FactionPromotion NoRetreat.Id.Name.Loca;No Surrender
-Id;Text;01.10.31934
+Id;Text;01.11.32090
 Fial Darg 01.NameId;World Eater
 Real Moonsilver.Tooltip.Name.Loca;Moonsilver
 DarkElf_Assassin.NameId;Infiltrator
@@ -16949,13 +17066,13 @@ Curse Spider.Tooltip.Name.Loca;Nestmother's Kiss
 Lycanthropy.Tooltip.Name.Loca;Lycanthrope
 MoonBuff.Tooltip.Name.Loca;Radiance of the Moon
 HarvestCorpseSkill.Tooltip.Description.Loca;Consume a nearby corpse and regain <nobr>[bonus]1[/] [mFocus].</nobr>
-OnDeathSpiders.Tooltip.Description.Loca;When this units dies [unit]4 [mUnit] Spiders[/] spawn from its corpse.
+OnDeathSpiders.Tooltip.Description.Loca;When this unit dies [unit]4 [mUnit] Spiders[/] spawn from its corpse.
 EclipseBuff.Tooltip.Name.Loca;Veil of the Moon
 #City_DarkElf.Description;The fortified keep of the [dmg_death]Norcaine[/], built of pure Obsidian and propelled into the air by constant sacrifices and dark magic.
 City_DarkElf.Name;Shal'Adir
 #DarkElf_Barracks.Description;Allows you to hire [unit][isquadsize:c] dark elven troops[/] when inside your [mDomain].
 #StartBarracks_DarkElf.Description;Allows you to hire [unit][isquadsize:c] sorceresses[/] when inside your [mDomain].
-curseSpiderSE.Tooltip.Description.Loca;When this units dies [unit][mUnit] Spiders[/] spawn from its corpse.
+curseSpiderSE.Tooltip.Description.Loca;When this unit dies [unit][mUnit] Spiders[/] spawn from its corpse.
 CauseTorment.Tooltip.Name.Loca;Curse of Torment
 CauseTormentSE.Tooltip.Name.Loca;Tormented
 Blade Mastery.Tooltip.Name.Loca;Blade Mastery
@@ -16998,7 +17115,7 @@ InfiltrateCityForDarkElves Skill.Tooltip.Name.Loca;Infiltrate city for the Norca
 #Ext_Hire_DarkElves_01.DisplayName;Sinistra Annex
 #Ext_Hire_DarkElves_02.DisplayName;Dracon Annex
 #Ext_Hire_DarkElves_03.DisplayName;Archon Annex
-#Ext_Hire_DarkElves_01.Description;Gain [bonus]+1[/] Reputation per day with all [tutorial]infiltrated[/] cities.
+#Ext_Hire_DarkElves_01.Description;Gain [bonus]{FactionModifiers.FactionInfluences[0].ReputationDeltaPerTurn:c+-}[/] Reputation per day with all [tutorial]infiltrated[/] cities.
 #Ext_Hire_DarkElves_04.Description;Receive 2 [divine]Moonsilver[/] every [moon]full moon[/].
 #Ext_Hire_DarkElves_04.DisplayName;Moonbound Miners
 #Dark Elves City Adventure 1.4ff533a2-dda4-4bb9-af33-c9c099109993;"Of sorts.", the third nods. "You see, those annoying dwarves have been encroaching on our territory."\n\nYou cock your head at that. They've just dropped anchors in Norimar, and by no means does that make this piece of land 'their territory'.\n\n"Eliminate them, and we shall grant you access to some of our lesser wares. Impress us, and you'll earn yourself a reward."
@@ -17058,7 +17175,7 @@ Dark Elves City Adventure 2.9ac0bdb1-3623-4e37-afdd-ad472f5bade4;Political games
 #Dark Elves City Adventure 2 Infiltration Complete.1973e8ae-aa35-4d63-9c54-c2cc1d5791d1;The dark elf sways her head left to right. "A central location, easy to access yet unassuming. The plaza is where news spreads first, where deals are struck, and where people talk without realizing who might be listening. Not bad, but we could have done better."\n
 Dark Elves City Adventure 2 Infiltration Complete.e3deee4f-d6a6-45df-be9e-cbcd5930ac40;Onwards then.
 #Dark Elves City Adventure 2 Infiltration Complete.8726cc81-dfc3-47ce-824d-de441e7affa1;Making your way through the bustling city, you arrive at your chosen location shortly after.\n\nOnce settled in, the dark elf poses another question. \n\n"I need a quick way into high society. How should we best approach this?"
-AstrologyConstellation.PerComponentLoca;Per {component} essence:
+AstrologyConstellation.PerComponentLoca;Per fused {component} essence:
 #Item_Astrology_EADL.Tooltip.Name.Loca;Uncut Diamond
 #Item_Astrology_EEAADDLL.Tooltip.Name.Loca;Diamond
 #Item_Astrology_EEEAAADDDLLL.Tooltip.Name.Loca;Flawless Diamond
@@ -17179,7 +17296,7 @@ FirstCraftingHelp.Astrology_03;[tutorial]Stardust[/] is a rare [item]item[/] tha
 #Item_Astrology_AD.Tooltip.Name.Loca;Uncut Onyx
 Summon Starchild.Tooltip.Description.Loca;Summon a Celestial, an initially meek unit that grows stronger the more you invest in constellations.
 ConfirmConstellationButton.Localization;Fuse
-TowerCrafting_Astrology.PermanentHelp;The lowest threshold of any involved essence will determine the quality of the crafted jewel:<size=75%>\n\nUncut <pos=25%><sprite name="thresholds" tint=1>\nNormal <pos=25%><sprite name="thresholds" tint=1><sprite name="thresholds" tint=1>\nFlawless <pos=25%><sprite name="thresholds" tint=1><sprite name="thresholds" tint=1><sprite name="thresholds" tint=1></size>
+TowerCrafting_Astrology.PermanentHelp;The lowest threshold of any involved essence will determine the quality of the crafted jewel:<size=75%>\n\nUncut <pos=25%><sprite name="thresholds" tint=1>\nCut <pos=25%><sprite name="thresholds" tint=1><sprite name="thresholds" tint=1>\nFlawless <pos=25%><sprite name="thresholds" tint=1><sprite name="thresholds" tint=1><sprite name="thresholds" tint=1></size>
 Werewolf Interaction.cb48acb0-0a12-4b7a-9a2f-2553afc67757;You bit one of mine. Now you'll pay.
 #Werewolf Interaction.e3471a49-ade9-48f5-9cc8-7563983a1b76;Is there a cure?
 #Werewolf Interaction.484e445c-d923-41cf-aa06-c7a8e499ec4a;He looks despondent. "I wouldn’t know who to ask." Then, his face brightens with sudden hope. "Can you help me, grand mage? I’ll wait here for you - no matter how long it takes! Please, help me."
@@ -17344,3 +17461,5 @@ Lycanthropy Buff.Tooltip.Beast;This unit also counts as a [tutorial]Beast[/].
 UnfusedChanges.Localization;Unfused changes!
 Help_GemUpcrafting_Title;Jewel Upcrafting
 Help_GemUpcrafting_Desc;Combine 3 jewels of the same level to craft one jewel of the next higher level.
+NextActionButton.UnfusedConstellationNextAction.Localization;Fuse Constellation
+EndTurnWarning.UnfusedConstellation.Localization;You have constellations with unfused changes.\n[mana]Your bonus will only apply after fusing![/]
